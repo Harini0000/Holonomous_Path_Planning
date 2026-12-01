@@ -103,19 +103,6 @@ Sampling-based planners were configured with:
 | **RRT** | 96.0% | 7.77 ± 10.65 | 6.64 ± 2.71 | 1.830 |
 | **RRT*** | 96.0% | 105.14 ± 25.78 | 4.91 ± 1.74 | 1.368 |
 
-## Visualizations
-
-Add the generated PNG files to your repository so they render directly on GitHub.
-
-| Feasibility | Computation Time |
-|---|---|
-| ![Feasibility](benchmark_outputs/feasibility.png) | ![Computation Time](benchmark_outputs/computation_time.png) |
-
-| Path Efficiency Ratio | Slalom Course Overlay |
-|---|---|
-| ![Path Efficiency](benchmark_outputs/path_efficiency.png) | ![Slalom Overlay](benchmark_outputs/slalom_overlay.png) |
-
----
 
 ## Key Takeaways
 
