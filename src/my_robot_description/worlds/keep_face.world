@@ -1,0 +1,73 @@
+<?xml version="1.0" ?>
+<sdf version="1.6">
+  <world name="default">
+    <include><uri>model://sun</uri></include>
+    <include><uri>model://ground_plane</uri></include>
+
+    <!-- Red Target Sphere -->
+    <model name="red_target">
+      <pose>4.2 1.8 0.5 0 0 0</pose>
+      <static>true</static>
+      <link name="link">
+        <visual name="visual">
+          <geometry><sphere><radius>0.02</radius></sphere></geometry>
+          <material>
+            <ambient>1 0 0 1</ambient>
+            <diffuse>1 0 0 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <!-- Wall 1: Center Blocker -->
+    <model name="wall_1">
+      <pose>1.2 0.0 0.5 0 0 0</pose>
+      <static>true</static>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.2 2.2 1.0</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.2 2.2 1.0</size></box></geometry></visual>
+      </link>
+    </model>
+
+    <!-- Wall 2: Upper Gate Baffle -->
+    <model name="wall_2">
+      <pose>2.4 1.6 0.5 0 0 0</pose>
+      <static>true</static>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.2 1.8 1.0</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.2 1.8 1.0</size></box></geometry></visual>
+      </link>
+    </model>
+
+    <!-- Wall 3: Lower Gate Baffle -->
+    <model name="wall_3">
+      <pose>2.4 -1.6 0.5 0 0 0</pose>
+      <static>true</static>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.2 1.8 1.0</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.2 1.8 1.0</size></box></geometry></visual>
+      </link>
+    </model>
+
+    <!-- Wall 4: Horizontal Shelf -->
+    <model name="wall_4">
+      <pose>3.6 0.6 0.5 0 0 0</pose>
+      <static>true</static>
+      <link name="link">
+        <collision name="c"><geometry><box><size>1.2 0.2 1.0</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>1.2 0.2 1.0</size></box></geometry></visual>
+      </link>
+    </model>
+
+    <!-- Pillar 1: Lower Right Obstacle -->
+    <model name="pillar_1">
+      <pose>3.5 -1.5 0.5 0 0 0</pose>
+      <static>true</static>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.4 0.4 1.0</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.4 0.4 1.0</size></box></geometry></visual>
+      </link>
+    </model>
+
+  </world>
+</sdf>
