@@ -105,11 +105,21 @@ Sampling-based planners were configured with:
 
 
 ## Key Takeaways
+**A* vs. Dijkstra**
 
-- **A* vs. Dijkstra:** Both deterministic grid planners achieved **100% feasibility** and identical optimal path lengths (`4.68 m`), but A*'s Euclidean heuristic reduced computation time by approximately **3x** (`0.42 ms` vs. `1.27 ms`).
-- **RRT vs. RRT*:** Adding local parent selection and tree rewiring in RRT* reduced average path length by approximately **26%** over standard RRT (`4.91 m` vs. `6.64 m`), at the cost of a **13.5x increase in computation time** (`105.14 ms` vs. `7.77 ms`).
-- **Continuous Space Advantage:** On the cross-map slalom route from `(0.0, 0.0)` to `(4.2, 1.8)`, **RRT* (`6.12 m`) outperformed both A* and Dijkstra (`6.33 m`)** because continuous-space sampling is not restricted to 8-directional grid steps.
-- **Narrow-Passage Limits:** Both sampling-based planners failed on **4% of trials** (`96.0%` feasibility) when random sampling struggled to navigate tight obstacle corridors within 1,000 iterations.
+Both deterministic grid planners achieved 100% feasibility and identical optimal path lengths (4.68 m). However, A*'s Euclidean heuristic reduced computation time by approximately 3× (0.42 ms vs. 1.27 ms).
+
+**RRT vs. RRT***
+
+Adding local parent selection and tree rewiring in RRT* reduced the average path length by approximately 26% compared with standard RRT (4.91 m vs. 6.64 m), at the cost of a 13.5× increase in computation time (105.14 ms vs. 7.77 ms).
+
+**Continuous-Space Advantage**
+
+On the cross-map slalom route from (0.0, 0.0) to (4.2, 1.8), RRT* achieved a shorter path (6.12 m) than A* and Dijkstra (6.33 m). This demonstrates the advantage of continuous-space sampling over 8-directional grid-based planning.
+
+**Narrow-Passage Limitations**
+
+Both sampling-based planners failed in 4% of trials, achieving 96% feasibility. Random sampling occasionally struggled to navigate narrow obstacle corridors within the 1,000-iteration limit.
 
 ---
 
